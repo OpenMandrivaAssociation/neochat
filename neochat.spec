@@ -5,7 +5,7 @@
 %define gitbranchd %(echo %{gitbranch} |sed -e "s,/,-,g")
 
 Name: neochat
-Version: 26.08.3
+Version: 26.12.0
 Release: %{?git:0.%{git}.}1
 # znver1 671361 SIGKILLed the linker of neochat and its tests
 # (c++: unable to execute command: Killed, exit 134). aarch64 and
@@ -74,6 +74,7 @@ BuildRequires: pkgconfig(appstream-glib)
 BuildRequires: cmake(KF6SyntaxHighlighting)
 BuildRequires: qt6-qtbase-theme-gtk3
 BuildRequires: qt6-qtmultimedia-gstreamer
+BuildRequires:	cmake(KF6KirigamiAppComponents)
 Requires: hicolor-icon-theme
 Requires: kf6-kirigami
 Requires: %{_lib}KF6ItemModels
